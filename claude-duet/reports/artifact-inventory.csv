@@ -1,0 +1,19 @@
+path,class,confidence,reason,size,last_commit,commits,named_by
+.claude/pm/CLAIMS.jsonl,supporting,medium,lives in a supporting folder,1434,2026-11-10,6,0
+.claude/pm/PENDING-TASK.md,probably-useless,medium,empty file,0,2026-11-09,3,0
+.claude/pm/PROGRESS.jsonl,supporting,medium,lives in a supporting folder,1618,2026-11-10,3,0
+.claude/pm/evidence/wave28-proof-2026-11-09.md,supporting,medium,lives in a supporting folder,7568,2026-11-10,1,1
+.github/ISSUE_TEMPLATE/yajna-reader-feedback.yml,supporting,medium,lives in a supporting folder,1457,2026-09-09,1,3
+.github/workflows/tests.yml,final,high,CI workflow,398,2026-11-09,2,2
+.gitignore,final,high,"entry point, manifest or root config",76,2026-11-09,3,0
+CLAUDE.md,final,high,"entry point, manifest or root config",1580,2026-11-09,3,4
+LICENSE,final,high,"entry point, manifest or root config",1068,2026-09-09,1,1
+README.md,final,high,"entry point, manifest or root config",3285,2026-10-12,3,0
+build.py,final,medium,named by 9 other file(s),10205,2026-11-09,3,9
+config.json,final,medium,named by 6 other file(s),1852,2026-09-26,10,6
+decks.json,final,medium,named by 8 other file(s),585149,2026-09-26,5,8
+index.html,final,high,"entry point, manifest or root config",549984,2026-09-26,10,5
+template.html,final,medium,named by 5 other file(s),78061,2026-09-26,7,5
+tests/test_index_in_sync.py,supporting,medium,lives in a supporting folder,2579,2026-11-09,2,2
+tests/test_yajna_reader_build.py,supporting,medium,lives in a supporting folder,6195,2026-11-09,3,1
+tests/test_yajna_reader_params.py,supporting,medium,lives in a supporting folder,35509,2026-11-09,7,1
