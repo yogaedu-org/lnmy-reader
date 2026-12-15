@@ -1,0 +1,38 @@
+{
+ "repo": "yogaedu-org__lnmy-reader",
+ "tracked_files": 18,
+ "opdocs": [
+  {
+   "file": "CLAUDE.md",
+   "lines": 26,
+   "last_commit": "2026-11-11"
+  },
+  {
+   "file": "README.md",
+   "lines": 81,
+   "last_commit": "2026-10-12"
+  }
+ ],
+ "opdoc_count": 2,
+ "code_files": 10,
+ "env_in_code": 1,
+ "has_config": true,
+ "tests": 3,
+ "test_timing": false,
+ "last_commit": "2026-11-12",
+ "default_branch": "main",
+ "hardcoded_total": 0,
+ "findings": [
+  {
+   "kind": "tests-no-runtime",
+   "severity": "medium",
+   "file": "tests/test_index_in_sync.py",
+   "line": 0,
+   "text": "3 test files, no sign any of them report run time",
+   "evidence": "KA standard: every long-running test, harness or suite reports how long it took",
+   "guess": true
+  }
+ ],
+ "ignored_local_refs": 0,
+ "seconds": 0.0
+}
